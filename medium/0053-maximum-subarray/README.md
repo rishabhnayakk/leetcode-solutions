@@ -51,9 +51,9 @@ Explanation: The subarray [5,4,-1,7,8] has the largest sum 23.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 71.6 MB (beats 85.01%)  
-**Submitted:** 2026-11-29T19:33:27.079Z  
+**Runtime:** 1 ms (beats 39.64%)  
+**Memory:** 71.8 MB (beats 31.09%)  
+**Submitted:** 2026-11-30T16:58:36.194Z  
 
 ```cpp
 
