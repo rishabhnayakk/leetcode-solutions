@@ -13,7 +13,8 @@ C++
 **Example 1:**
 
 ```
-Input:string s = "babad";Output: "bab"
+Input: s = "babad"
+Output: "bab"
 Explanation: "aba" is also a valid answer.
 
 ```
@@ -21,7 +22,8 @@ Explanation: "aba" is also a valid answer.
 **Example 2:**
 
 ```
-Input:string s = "cbbd";Output: "bb"
+Input: s = "cbbd"
+Output: "bb"
 
 ```
 
@@ -35,29 +37,25 @@ Input:string s = "cbbd";Output: "bb"
 ## Solution
 
 **Language:** C++  
-**Runtime:** 22 ms (beats 35.85%)  
-**Memory:** 22 MB (beats 26.72%)  
-**Submitted:** 2026-11-29T19:46:19.287Z  
+**Runtime:** 22 ms (beats 35.46%)  
+**Memory:** 22.1 MB (beats 25.69%)  
+**Submitted:** 2026-12-02T10:56:11.523Z  
 
 ```cpp
 class Solution {
 public:
     string longestPalindrome(string s) {
         string ans = "";
-
         for (int i = 0; i < s.length(); i++) {
             int l = i, r = i;
-
             while (l >= 0 && r < s.length() && s[l] == s[r]) {
                 if (r - l + 1 > ans.length())
                     ans = s.substr(l, r - l + 1);
                 l--;
                 r++;
             }
-
             l = i;
             r = i + 1;
-
             while (l >= 0 && r < s.length() && s[l] == s[r]) {
                 if (r - l + 1 > ans.length())
                     ans = s.substr(l, r - l + 1);
@@ -65,7 +63,6 @@ public:
                 r++;
             }
         }
-
         return ans;
     }
 };
