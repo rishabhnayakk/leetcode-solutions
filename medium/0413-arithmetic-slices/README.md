@@ -44,8 +44,8 @@ Output: 0
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 11 MB (beats 13.28%)  
-**Submitted:** 2026-12-06T14:16:04.651Z  
+**Memory:** 10.8 MB (beats 60.10%)  
+**Submitted:** 2026-12-06T14:20:32.127Z  
 
 ```cpp
 class Solution {
