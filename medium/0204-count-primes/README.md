@@ -8,6 +8,8 @@ Given an integer `n`, return *the number of prime numbers that are strictly less
 
  
 
+Original
+C++
 **Example 1:**
 
 ```
@@ -42,9 +44,9 @@ Output: 0
 ## Solution
 
 **Language:** C++  
-**Runtime:** 203 ms (beats 80.55%)  
-**Memory:** 14 MB (beats 67.55%)  
-**Submitted:** 2026-10-29T18:23:21.641Z  
+**Runtime:** 214 ms (beats 48.14%)  
+**Memory:** 14 MB (beats 56.26%)  
+**Submitted:** 2026-12-08T14:55:56.984Z  
 
 ```cpp
 class Solution {
