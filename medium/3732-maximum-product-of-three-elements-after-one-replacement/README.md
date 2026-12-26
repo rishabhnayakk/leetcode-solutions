@@ -61,21 +61,21 @@ There is no way to replace an element with another integer and not have a 0 in t
 
 **Language:** C++  
 **Runtime:** 50 ms (beats 23.49%)  
-**Memory:** 124 MB (beats 96.81%)  
-**Submitted:** 2026-12-26T14:14:59.620Z  
+**Memory:** 124.1 MB (beats 76.71%)  
+**Submitted:** 2026-12-26T14:15:47.349Z  
 
 ```cpp
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        int n = nums.size();
-        for(int i = 0; i < n; i++) {
-            if(nums[i] < 0) {
-                nums[i] *= -1;
+        int n=nums.size();
+        for(int i=0;i<n;i++){
+            if(nums[i]<0){
+                nums[i]*=-1;
             }
         }
-        sort(nums.begin(), nums.end());
-        return 1LL * nums[n-1] * nums[n-2] * 100000;
+        sort(nums.begin(),nums.end());
+        return 1LL*nums[n-1]*nums[n-2]*100000;
     }
 };
 ```
